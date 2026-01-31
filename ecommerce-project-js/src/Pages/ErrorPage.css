@@ -1,0 +1,16 @@
+.error-message{
+  height: 100vh;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color:gray;
+}
+
+h1{
+  margin: 0px;
+  font-size:80px;
+}
+h2{
+  font-size: 50px;
+}
